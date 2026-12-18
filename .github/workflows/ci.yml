@@ -1,0 +1,34 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  pipeline:
+    name: install → test → lint → build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Kodni olish
+        uses: actions/checkout@v4
+
+      - name: Node.js o'rnatish
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - name: 1) Install
+        run: npm ci
+
+      - name: 2) Test
+        run: npm test
+
+      - name: 3) Lint
+        run: npm run lint
+
+      - name: 4) Build
+        run: npm run build

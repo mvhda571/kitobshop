@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KitobShop</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, sans-serif; background: #f6f4ef; color: #222; }
+    header { background: #2f4f3a; color: #fff; padding: 20px 24px; }
+    header h1 { margin: 0; font-size: 26px; }
+    header p { margin: 4px 0 0; opacity: .8; }
+    main { max-width: 1000px; margin: 0 auto; padding: 24px; display: grid; grid-template-columns: 1fr 300px; gap: 24px; }
+    #search { width: 100%; padding: 10px 12px; border: 1px solid #ccc; border-radius: 8px; font-size: 15px; margin-bottom: 16px; }
+    #books { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+    .card { background: #fff; border-radius: 10px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    .card h3 { margin: 0 0 4px; font-size: 17px; }
+    .author { color: #666; margin: 0 0 8px; font-size: 14px; }
+    .price { font-weight: 700; margin: 0; }
+    .stock { font-size: 13px; color: #888; }
+    button { background: #2f4f3a; color: #fff; border: 0; border-radius: 6px; padding: 8px 12px; cursor: pointer; }
+    button:disabled { background: #aaa; cursor: not-allowed; }
+    aside { background: #fff; border-radius: 10px; padding: 16px; height: fit-content; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+    aside h2 { margin-top: 0; font-size: 19px; }
+    #cart { padding-left: 18px; }
+    #cart li { margin-bottom: 8px; }
+    .rm { background: #b33; padding: 2px 7px; margin-left: 6px; }
+    #msg { color: #b33; min-height: 1em; }
+    .total { font-size: 18px; font-weight: 700; }
+    @media (max-width: 700px) { main { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>📚 KitobShop</h1>
+    <p>O'zbek adabiyoti kitob do'koni</p>
+  </header>
+  <main>
+    <section>
+      <input id="search" placeholder="Kitob yoki muallif qidiring..." />
+      <div id="books"></div>
+    </section>
+    <aside>
+      <h2>🛒 Savatcha</h2>
+      <ul id="cart"></ul>
+      <p id="msg"></p>
+      <p class="total">Jami: <span id="total">0 so'm</span></p>
+    </aside>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
