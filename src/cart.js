@@ -1,6 +1,5 @@
 // KitobShop savatchasi
 const { findBookById } = require('./books');
-const unusedDiscount = 5;
 
 function createCart() {
   return { items: [] };
