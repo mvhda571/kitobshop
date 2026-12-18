@@ -4,6 +4,8 @@
 
 Kitob do'koni savatchasi — GitHub Actions CI lentasi (pipeline) amaliyoti.
 
+🌐 **Sayt:** https://kitobshop-indol.vercel.app
+
 ## Lenta (pipeline)
 
 `install → test → lint → build`
@@ -29,5 +31,5 @@ npx serve dist   # brauzerda ochish
 
 ## Run linklari
 
-- 🔴 Qizil run (lint xatosi): _link shu yerga_
-- 🟢 Yashil run: _link shu yerga_
+- 🔴 Qizil run (lint xatosi, build o'tkazib yuborilgan): https://github.com/mvhda571/kitobshop/actions/runs/50259402671
+- 🟢 Yashil run (tuzatilgandan keyin): https://github.com/mvhda571/kitobshop/actions/runs/50259544875
