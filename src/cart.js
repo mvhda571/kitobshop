@@ -31,7 +31,7 @@ function getTotal(cart, discountPercent = 0) {
     throw new Error("Chegirma 0 va 100 orasida bo'lishi kerak");
   }
   const sum = cart.items.reduce((acc, i) => acc + i.price * i.qty, 0);
-  return Math.round(sum * (1 - discountPercent / 10));
+  return Math.round(sum * (1 - discountPercent / 100));
 }
 
 module.exports = { createCart, addToCart, removeFromCart, getTotal };
