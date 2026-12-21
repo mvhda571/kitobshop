@@ -80,4 +80,4 @@ Agar Copilot testdagi `81000` ni `0` ga o'zgartirishni taklif qilganida — rad 
 
 ### 5. Natija
 
-Tuzatildi → lenta yashil: _yashil run linki_
+Tuzatildi → lenta yashil: https://github.com/mvhda571/kitobshop/actions/runs/50779219376
